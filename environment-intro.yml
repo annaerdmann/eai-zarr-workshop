@@ -1,0 +1,19 @@
+name: intro
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - matplotlib
+  - xarray
+  - fsspec
+  - s3fs
+  - h5py
+  - h5netcdf
+  - fiona
+  - shapely
+  - cartopy
+  - pip
+  - pip:
+      - zarr>=3.0.0
+      - obstore
